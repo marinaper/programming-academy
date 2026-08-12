@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programming Academy</title>
+</head>
+
+<body>
+    <!-- start form -->
+    <form action="learning_path.html" method="post">
+        <h2>Student Registration</h2>
+        <h5> welcome you . please fill this form </h5>
+        <!-- start div user name  -->
+        <div>
+
+            <label for="user_name">please enter your name</label>
+            <input id="user_name" type="text" name="user_name" required placeholder="enter your name">
+
+        </div>
+        <!-- end div user name -->
+        <!-- start div email  -->
+        <div>
+
+            <label for="mail">please enter your email</label>
+            <input id="mail" type="email" name="e_mail" required placeholder="enter your email">
+
+        </div>
+        <!-- end div email -->
+        <!-- start div date_of_birth -->
+        <div>
+
+            <label for="date">please enter your date of birth</label>
+            <input id="date" type="date" name="date_birth" required placeholder="enter your date of birth">
+
+        </div>
+        <!-- end div date_of_birth -->
+        <!-- start div phone_number -->
+        <div>
+
+            <label for="phone">please enter your mobile phone</label>
+            <input id="phone" type="tel" name="mobile_number" required placeholder="01xxxxxxxxx">
+
+        </div>
+        <!-- end div phone_number -->
+        <!-- start div favorite language -->
+        <div>
+            <p>what is your favotite language (choose only one)</p>
+            <label for="html">html</label>
+            <input id="html" type="radio" name="fav" value="html">
+            <br>
+            <label for="css">css</label>
+            <input id="css" type="radio" name="fav" value="css">
+            <br>
+            <label for="js">js</label>
+            <input id="js" type="radio" name="fav" value="js">
+            <br>
+            <label for="php">php</label>
+            <input id="php" type="radio" name="fav" value="php">
+
+        </div>
+        <!-- end div favorite language -->
+
+        <!-- start div  technologies -->
+
+        <div>
+            <p>what is your technologies (choose one or more)</p>
+            <label for="html">html</label>
+            <input id="html" type="checkbox" name="tech" value="html">
+            <br>
+            <label for="css">css</label>
+            <input id="css" type="checkbox" name="tech" value="css">
+            <br>
+            <label for="js">js</label>
+            <input id="js" type="checkbox" name="tech" value="js">
+            <br>
+            <label for="php">php</label>
+            <input id="php" type="checkbox" name="tech" value="php">
+
+        </div>
+        <!-- end div  technologies -->
+        <!-- start div  level -->
+        <div>
+            <p>what is your programming level</p>
+            <label for="level">poor</label>
+            <input type="radio" name="level" id="level" value="poor">
+            <br>
+            <label for="level">good</label>
+            <input type="radio" name="level" id="level" value="good">
+            <br>
+            <label for="level">very good</label>
+            <input type="radio" name="level" id="level" value=" very good">
+            <br>
+            <label for="level">excellent</label>
+            <input type="radio" name="level" id="level" value="excellent">
+
+        </div>
+        <!-- end div  level -->
+        <!-- start learn_language -->
+        <div>
+            <label for="lang1">what language you want to learn</label>
+            <input id="lang1" type="text" required placeholder="enter the language name">
+        </div>
+        <!-- end learn_language -->
+        <!-- start div summary -->
+        <div>
+            <label for="info">summary of you and your goal </label>
+            <textarea id="info" name="about_user" cols="40" required></textarea>
+        </div>
+        <!-- start div summary -->
+        <!-- submit -->
+        <input type="submit" value="next page">
+    </form>
+    <!-- end form -->
+</body>
+
+</html>
